@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Project Expo</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+
+<header>Project Expo</header>
+
+<div class="container">
+
+  <h2>🛠 Register for Project Expo</h2>
+  <p>Showcase your real-time projects and creativity.</p>
+
+  <form id="regForm" method="POST" action="https://script.google.com/macros/s/AKfycby5Ci6-tEdt6P7PYbjJ_8a1a2O5HEhtMa_-l1fyD2lLBVct9UVrn0wt1B4FfBXBZ_-F/exec">
+
+      <input type="hidden" name="event" value="Project Expo">
+
+      <input type="text" name="name" placeholder="Full Name" required
+             pattern="[A-Za-z ]{3,}" title="Enter a valid name">
+
+      <input type="text" name="college" placeholder="College Name" required
+             pattern=".{3,}" title="Enter a valid college name">
+
+      <input type="email" name="email" placeholder="Email Address" required>
+
+      <input type="text" name="phone" placeholder="Phone Number" required
+             pattern="[0-9]{10}" maxlength="10"
+             title="Enter a 10-digit mobile number">
+
+      <button class="btn">Submit</button>
+  </form>
+
+  <a href="programs.html" class="back">← Back to Programs</a>
+
+</div>
+
+</body>
+</html>
